@@ -70,26 +70,26 @@ namespace CompanyOfGenerals.Scripts.Camera
             if (_useEdgeScrolling)
             {
                 // if (InputSystem.)
-                // if (_inputListener.MousePosition != Vector2.zero)
-                // {
-                //     if (_inputListener.MousePosition.y > Screen.height - _panBorderThickness)
-                //     {
-                //         moveDirection.y += 1;
-                //     }
-                //     if (_inputListener.MousePosition.y < _panBorderThickness)
-                //     {
-                //         moveDirection.y += -1;
-                //     }
-                //     if (_inputListener.MousePosition.x > Screen.width - _panBorderThickness)
-                //     {
-                //         moveDirection.x += 1;
-                //     }
-                //     if (_inputListener.MousePosition.x < _panBorderThickness)
-                //     {
-                //         moveDirection.x += -1;
-                //     }
+                if (_inputListener.MousePosition != Vector2.zero)
+                {
+                    if (_inputListener.MousePosition.y > Screen.height - _panBorderThickness)
+                    {
+                        moveDirection.z += 1;
+                    }
+                    if (_inputListener.MousePosition.y < _panBorderThickness)
+                    {
+                        moveDirection.z += -1;
+                    }
+                    if (_inputListener.MousePosition.x > Screen.width - _panBorderThickness)
+                    {
+                        moveDirection.x += 1;
+                    }
+                    if (_inputListener.MousePosition.x < _panBorderThickness)
+                    {
+                        moveDirection.x += -1;
+                    }
                     
-                // }
+                }
 
                 // if (_inputListener.MousePosition.y != 0)
                 // {

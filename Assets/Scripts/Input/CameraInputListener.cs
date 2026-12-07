@@ -23,9 +23,9 @@ namespace CompanyOfGenerals.Scripts.Input
             _inputSystem.Enable();
 
             _movementAction = _inputSystem.Camera.Move;
-            // _lookAction = _inputSystem.Camera.LookModified;
+            _lookAction = _inputSystem.Camera.LookModified;
             _rotateAction = _inputSystem.Camera.Rotate;
-            _zoomAction = _inputSystem.Camera.LookModified;
+            _zoomAction = _inputSystem.Camera.Zoom;
         }
 
         private void OnDestroy()
@@ -46,13 +46,13 @@ namespace CompanyOfGenerals.Scripts.Input
             }
         }
 
-        // public Vector2 MousePosition
-        // {
-        //     get
-        //     {
-        //         return new Vector2(_lookAction.ReadValue<Vector2>().x, _lookAction.ReadValue<Vector2>().y);
-        //     }
-        // }
+        public Vector2 MousePosition
+        {
+            get
+            {
+                return new Vector2(_lookAction.ReadValue<Vector2>().x, _lookAction.ReadValue<Vector2>().y);
+            }
+        }
 
         public float RotateKeys
         {

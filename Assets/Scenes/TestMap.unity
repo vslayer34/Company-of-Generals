@@ -3076,7 +3076,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CompanyOfGenerals.Scripts.Camera.CameraMovement
   _panSpeed: 25
   _panBorderThickness: 15
-  _useEdgeScrolling: 0
+  _useEdgeScrolling: 1
   _mapLimits: {x: 50, y: 50}
   _camera: {fileID: 1823688467}
   _zoomSpeed: 200
